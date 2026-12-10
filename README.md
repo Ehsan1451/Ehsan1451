@@ -49,13 +49,6 @@ A personal finance management application designed to help users organize, track
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ehsan1451&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ehsan1451&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 💡 My Philosophy
 
